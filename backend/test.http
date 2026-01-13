@@ -1,0 +1,26 @@
+### Create a new post
+POST http://127.0.0.1:8000/api/posts
+Content-Type: application/json
+
+{
+  "title": "My First Post",
+  "content": "This is my first post content"
+}
+
+### Get all posts
+GET http://127.0.0.1:8000/api/posts
+
+### Get single post (replace 1 with actual post ID)
+GET http://127.0.0.1:8000/api/posts/1
+
+### Update a post (replace 1 with actual post ID)
+PUT http://127.0.0.1:8000/api/posts/1
+Content-Type: application/json
+
+{
+  "title": "Updated Post Title",
+  "content": "Updated content here"
+}
+
+### Delete a post (replace 1 with actual post ID)
+DELETE http://127.0.0.1:8000/api/posts/1
